@@ -1,4 +1,4 @@
-#### This document describes the necessary steps required to access the Web Administration for Feature Flags
+#### This document describes the necessary steps required to access the Web Console for Feature Flags
 
 1. Fork or checkout the project
 2. This project packages a custom Apache Felix with all the necessary bundles required to run feature flags
