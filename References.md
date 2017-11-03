@@ -1,4 +1,5 @@
 1. http://featureflags.io
 2. https://advisesolutions.se/nyheter/2017/10/12/how-we-use-feature-flags
 3. https://launchdarkly.com/featureflags.html
-
+4. https://youtu.be/dDf2t-E_Ea8?t=11m20s (Facebook's Gatekeeper)
+5. https://www.youtube.com/watch?v=28ZAoStv-Xw (Launch Darkly)
