@@ -5,3 +5,4 @@
 5. https://www.youtube.com/watch?v=28ZAoStv-Xw (Launch Darkly)
 6. https://stackoverflow.com/questions/7707383/what-is-a-feature-flag/39173317#39173317
 7. https://www.youtube.com/watch?v=lqRQYEHAtpk (Sam Newman)
+8. http://featureflags.io/feature-flags-cleaning-up/
