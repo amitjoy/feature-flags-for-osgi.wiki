@@ -4,4 +4,4 @@
 4. https://youtu.be/dDf2t-E_Ea8?t=11m20s (Facebook's Gatekeeper)
 5. https://www.youtube.com/watch?v=28ZAoStv-Xw (Launch Darkly)
 6. https://stackoverflow.com/questions/7707383/what-is-a-feature-flag/39173317#39173317
-7. https://www.youtube.com/watch?v=lqRQYEHAtpk (Sam Newmann)
+7. https://www.youtube.com/watch?v=lqRQYEHAtpk (Sam Newman)
