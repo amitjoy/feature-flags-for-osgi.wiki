@@ -1,1 +1,1 @@
-Feature Flags for OSGi
+Copyright (C) 2017 Amit Kumar Mondal
