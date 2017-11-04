@@ -7,3 +7,4 @@
 7. https://www.youtube.com/watch?v=lqRQYEHAtpk (Sam Newman)
 8. http://featureflags.io/feature-flags-cleaning-up/
 9. http://swreflections.blogspot.de/2014/08/feature-toggles-are-one-of-worst-kinds.html
+10. https://abhishek-tiwari.com/decoupling-deployment-and-release-feature-toggles/
