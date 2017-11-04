@@ -6,3 +6,4 @@
 6. https://stackoverflow.com/questions/7707383/what-is-a-feature-flag/39173317#39173317
 7. https://www.youtube.com/watch?v=lqRQYEHAtpk (Sam Newman)
 8. http://featureflags.io/feature-flags-cleaning-up/
+9. http://swreflections.blogspot.de/2014/08/feature-toggles-are-one-of-worst-kinds.html
