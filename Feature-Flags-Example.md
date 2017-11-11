@@ -10,4 +10,4 @@
 8. Open Console
 9. Execute `cd forked-directory-location\feature-flags-osgi/felix-distro/felix-framework-5.6.8-packaged-for-feature-flags`
 10. `java -jar bin/felix.jar`
-11. Open browser and access `http://ip_address//features`
+11. Open browser and access `http://ip_address//services/featureflags/configurations`
