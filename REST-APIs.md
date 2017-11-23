@@ -2,7 +2,7 @@ This [bundle](https://github.com/amitjoy/feature-flags-for-osgi/tree/master/com.
 
 The URI patterns are as follows:
 
-GET: /featureflags/features
-GET: /featureflags/features/{featureID}
-PUT: /featureflags/features/{featureID}
-PUT Request Body: boolean value
+* GET: /featureflags/features
+* GET: /featureflags/features/{featureID}
+* PUT: /featureflags/features/{featureID}
+* PUT Request Body: boolean value
