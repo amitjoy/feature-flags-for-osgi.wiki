@@ -5,4 +5,5 @@ The URI patterns are as follows:
 * GET: /featureflags/features
 * GET: /featureflags/features/{featureID}
 * PUT: /featureflags/features/{featureID}
-* PUT Request Body: boolean value
+
+PUT Request Body: boolean value
